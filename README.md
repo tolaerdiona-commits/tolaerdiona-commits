@@ -7,7 +7,6 @@
 <p>
 <a href="https://huggingface.co/erdionatola"><img src="https://img.shields.io/badge/Hugging%20Face-erdionatola-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 <a href="https://www.kaggle.com/erdiona"><img src="https://img.shields.io/badge/Kaggle-erdiona-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-<a href="https://github.com/tolaerdiona-commits"><img src="https://img.shields.io/badge/GitHub-tolaerdiona--commits-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 </div>
@@ -90,8 +89,6 @@ Suggests jewellery metals for your skin tone from a selfie analysed in the brows
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=tolaerdiona-commits&theme=tokyonight&hide_border=true&ring=24C6DC&fire=24C6DC&currStreakLabel=24C6DC" alt="GitHub contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tolaerdiona-commits&theme=tokyo-night&hide_border=true&area=true&color=24c6dc&line=24c6dc&point=ffffff" alt="Contribution graph" width="100%" />
 
 </div>
 
